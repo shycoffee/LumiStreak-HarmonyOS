@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "LumiStreak HarmonyOS NEXT Habit & Focus Module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "LumiStreak Main Entry Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "鸿光习惯"
+    }
+  ]
+}

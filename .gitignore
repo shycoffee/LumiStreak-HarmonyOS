@@ -1,0 +1,19 @@
+# HarmonyOS / DevEco Studio
+.hvigor/
+.idea/
+.preview/
+build/
+entry/build/
+oh_modules/
+entry/oh_modules/
+local.properties
+*.hap
+*.hsp
+*.app
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
